@@ -1,4 +1,4 @@
-### Le Thanh Binh
+### Thanh Binh Le
 
 Senior Data Scientist at [Cake by VPBank](https://cake.vn), Hanoi, Vietnam. I build credit scoring models and the data systems behind them.
 
@@ -7,3 +7,4 @@ Senior Data Scientist at [Cake by VPBank](https://cake.vn), Hanoi, Vietnam. I bu
 - **Publication:** Vietnamese spelling error correction with a pointer-generator network, ICAISC 2024 ([paper](https://doi.org/10.1007/978-3-031-84353-2_3), [code](https://github.com/thanhbinhlee/Pointer-Network)).
 - **Next:** applying for a master's in data engineering and AI, starting September 2027.
 - **Contact:** [portfolio](https://thanhbinhlee.github.io), [LinkedIn](https://www.linkedin.com/in/thanh-binh-lee/), binhlethanhfptu@gmail.com
+
