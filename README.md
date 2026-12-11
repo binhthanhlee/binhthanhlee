@@ -13,9 +13,9 @@ Senior Data Scientist at [Cake by VPBank](https://cake.vn), Hanoi, Vietnam. I bu
 
 | Year | Project | Result | Links |
 | --- | --- | --- | --- |
-| 2025 | Real-time likelihood engine for bank products: LLM agents clean bank data, train a likelihood model and explain each recommendation. I built the ETL pipeline and the cleaning and explanation agents. | Second Prize (2nd of 106 teams), Hack &lt;CX&gt; Together 2025 | [Write-up](https://binhthanhlee.github.io/projects/bank-product-likelihood.html) · [Code](https://github.com/bhdl-ai/tcb-ai) |
+| 2025 | Real-time likelihood engine for bank products: LLM agents clean bank data, train a likelihood model and explain each recommendation. I built the ETL pipeline and the cleaning and explanation agents. | Second Prize (106 registered teams), Hack &lt;CX&gt; Together 2025 | [Write-up](https://binhthanhlee.github.io/projects/bank-product-likelihood.html) · [Code](https://github.com/bhdl-ai/tcb-ai) |
 | 2024 | Autonomous insight pipeline for hospital data: a virtual data analyst for patient data and staff feedback. I built the open-text pipeline (sentiment, summaries, suggested actions). | Runner-up, NRC × FPT Hackathon 2024 | [Write-up](https://binhthanhlee.github.io/projects/hospital-insight-pipeline.html) · [Code](https://github.com/bhdl-ai/nrc-ai) |
-| 2024 | Vietnamese spelling correction with a pointer-generator network (bachelor's thesis, 9.9/10). | Published at ICAISC 2024 (Springer) | [Paper](https://doi.org/10.1007/978-3-031-84353-2_3) · [Code](https://github.com/binhthanhlee/Pointer-Network) |
+| 2024 | Vietnamese spelling correction with a pointer-generator network (bachelor's thesis, 9.9/10). | Paper at ICAISC 2024 (Springer) | [Paper](https://doi.org/10.1007/978-3-031-84353-2_3) · [Code](https://github.com/binhthanhlee/Pointer-Network) |
 | 2026 | Auto EDA: a CSV explorer that runs entirely in the browser. | – | [Tool](https://binhthanhlee.github.io/auto-eda.html) |
 
 More on the [Projects page](https://binhthanhlee.github.io/projects/). Articles on credit scoring and embedding search: [Writing](https://binhthanhlee.github.io/writing/).
